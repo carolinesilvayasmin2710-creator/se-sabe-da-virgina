@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virginia Fonseca | Quiz de Fã</title>
+    <link rel="stylesheet" href="style1.css">
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+
+    <main class="card-container">
+        <header class="top-header">
+            <span class="badge">OFICIAL</span>
+            <h1>Universo Virginia</h1>
+            <p>Descubra se você realmente acompanha a rotina da maior influenciadora do Brasil!</p>
+        </header>
+
+        <div class="banner-img">
+            <img src="foto1.jpg" alt="Virginia Fonseca">
+        </div>
+
+        <form id="quizForm" onsubmit="event.preventDefault(); testarConhecimento();">
+            <div class="field-group">
+                <label for="idade">Sua Idade:</label>
+                <input type="number" id="idade" placeholder="Ex: 18">
+            </div>
+
+            <div class="field-group">
+                <label for="frequencia">Com que frequência assiste aos stories?</label>
+                <select id="frequencia">
+                    <option value="">Selecione...</option>
+                    <option value="sempre">Todos os dias sem falta</option>
+                    <option value="asvezes">Algumas vezes na semana</option>
+                    <option value="raro">Raramente</option>
+                </select>
+            </div>
+
+            <div class="field-group">
+                <label for="marca">Você consome produtos WePink?</label>
+                <select id="marca">
+                    <option value="">Selecione...</option>
+                    <option value="sim">Sim, amo!</option>
+                    <option value="nao">Ainda não</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn-primary">Verificar Nível de Fã →</button>
+        </form>
+
+        <div id="resultadoQuiz" class="box-resultado"></div>
+
+        <div class="link-prox">
+            <a href="index2.html">Ir para Validador de Descontos →</a>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

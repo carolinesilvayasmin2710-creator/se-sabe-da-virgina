@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virginia | Clube de Benefícios</title>
+    <link rel="stylesheet" href="style2.css">
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+
+    <main class="card-container2">
+        <header class="top-header">
+            <span class="badge">WEPINK & LIFESTYLE</span>
+            <h1>Resgate de Benefícios</h1>
+            <p>Digite seu cupom e dados para conferir se você tem direito a brindes exclusivos!</p>
+        </header>
+
+        <div class="banner-grid">
+            <img src="foto2.jpg" alt="Produtos WePink">
+            <img src="foto3.jpg" alt="Virginia no Programa">
+        </div>
+
+        <form id="cupomForm" onsubmit="event.preventDefault(); validarCupom();">
+            <div class="field-group">
+                <label for="cupom">Código do Cupom:</label>
+                <input type="text" id="cupom" placeholder="Ex: VIRGINIA10 ou WEPINK">
+            </div>
+
+            <div class="field-group">
+                <label for="valorGasto">Valor estimado em compras (R$):</label>
+                <input type="number" id="valorGasto" placeholder="Ex: 150">
+            </div>
+
+            <button type="submit" class="btn-secondary">Validar Cupom ✨</button>
+        </form>
+
+        <div id="resultadoCupom" class="box-resultado"></div>
+
+        <div class="link-prox">
+            <a href="index.html">← Voltar ao Quiz</a>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

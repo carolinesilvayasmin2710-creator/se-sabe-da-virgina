@@ -1,0 +1,25 @@
+.box-resultado {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 13px;
+    line-height: 1.5;
+    display: none;
+}
+
+.link-prox {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.link-prox a {
+    color: #a1a1b3;
+    font-size: 12px;
+    text-decoration: none;
+    border-bottom: 1px solid #a1a1b3;
+}
+
+.link-prox a:hover {
+    color: #fff;
+    border-color: #fff;
+}

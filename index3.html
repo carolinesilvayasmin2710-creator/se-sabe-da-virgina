@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virginia | Recomendador de Produtos</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+
+    <main class="card-container3">
+        <header class="top-header">
+            <span class="badge-p3">PÁGINA 3 DE 3</span>
+            <h1>Sua Linha Ideal</h1>
+            <p>Responda qual é a sua prioridade de beleza e descubra o produto perfeito para você!</p>
+        </header>
+
+        <div class="banner-p3">
+            <img src="foto3.jpg" alt="Virginia Fonseca Produtos">
+        </div>
+
+        <form id="produtoForm" onsubmit="event.preventDefault(); recomendarProduto();">
+            <div class="field-group">
+                <label for="categoria">O que você mais busca no momento?</label>
+                <select id="categoria">
+                    <option value="">Selecione...</option>
+                    <option value="perfume">Perfume Marcante</option>
+                    <option value="skincare">Cuidado com a Pele</option>
+                    <option value="maquiagem">Make Duradoura</option>
+                </select>
+            </div>
+
+            <div class="field-group">
+                <label for="orcamento">Qual o seu orçamento disponível?</label>
+                <select id="orcamento">
+                    <option value="">Selecione...</option>
+                    <option value="baixo">Até R$ 80,00</option>
+                    <option value="alto">Acima de R$ 80,00</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn-p3">Descobrir Produto Ideal 🛍️</button>
+        </form>
+
+        <div id="resultadoProduto" class="box-resultado"></div>
+
+        <nav class="nav-paginas">
+            <a href="index2.html" class="btn-link">← Voltar para Página 2</a>
+            <a href="index.html" class="btn-link">Início (Página 1)</a>
+        </nav>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
